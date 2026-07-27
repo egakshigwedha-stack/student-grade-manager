@@ -2,6 +2,8 @@
 
 int main() {
 
+    printf("Welcome To The System");
+
    int option;
    do {
         printf("Main Menu:\n");
